@@ -1,6 +1,6 @@
 cask "asmgr-desktop" do
-  version "1.1.30"
-  sha256 "1934001c6cee2385e4ed6eb093f23c9f0c3896db4c9a56badaf6af0b34f6725a"
+  version "1.1.31"
+  sha256 "2585aa6bc99e03e4caf895990c2b7f055f3a02aac6a68f1d4a00e676bd4e9969"
 
   url "https://github.com/izll/agent-session-manager-desktop/releases/download/v#{version}/asmgr-desktop_#{version}_darwin_arm64.tar.gz",
       verified: "github.com/izll/agent-session-manager-desktop/"
